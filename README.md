@@ -82,6 +82,7 @@
 | **[IBM Cloud](https://cloud.ibm.com/)** | ✅ **Lite Plan** | No expiry | 256MB Cloud Foundry App | ✅ No |
 | **[Railway](https://railway.app/)** | ✅ **$5 Credit (Trial)** | Usage-based | Simple UX, good for testing | ✅ No |
 | **[Hostim.dev](https://hostim.dev/)** | ⏱️ **5-day App Trial** | No sleep | Docker apps + always-free managed DBs | ✅ Yes |
+| **[Dorca Cloud](https://dorca.dev)** | ✅ **$20 Credit** |  | German PaaS, deploy from terminal/Git/SDK/MCP, no Git or K8s, EU/GDPR hosting | ✅ Yes |
 
 </div>
 
